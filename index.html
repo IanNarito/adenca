@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>| AD3NCA |</title>
+    <title>Ian Christian Narito | Cybersecurity, Equity Research, Quantitative Finance</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -295,13 +295,16 @@
       body::-webkit-scrollbar-thumb { background-color: var(--border-color); border-radius: 10px; }
 
 
+      .area-tabs { gap: .5rem; }
+      .area-tabs .nav-link { border: 1px solid var(--border-color); }
+      .area-tabs .nav-link.active { background: var(--accent-color); border-color: var(--accent-color); color: #fff !important; }
     </style>
 </head>
 <body>
 
   <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
     <div class="container">
-      <a class="navbar-brand codename" href="#home">AD<span class="accent">3</span>NCA</a>
+      <a class="navbar-brand codename" href="#home">Ian Christian <span class="accent">Narito</span></a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -309,7 +312,7 @@
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Work</a></li>
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
           <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
           <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
@@ -324,7 +327,7 @@
       <h1 class="codename">
         Hi, I'm <span id="animated-text"></span><span class="cursor">|</span>
       </h1>
-      <p class="lead">An aspiring penetration tester passionate about cybersecurity.</p>
+      <p class="lead">IT student working across cybersecurity, equity research, and quantitative finance.</p>
       
       <div class="social-icons mt-4">
         <a href="https://github.com/IanNarito" target="_blank" aria-label="GitHub Profile">
@@ -354,7 +357,7 @@
         <div class="col-lg-8">
           <h3>My name is Ian Christian Narito</h3>
           <p class="text-secondary">
-            I'm a dedicated and curious cybersecurity enthusiast with a focus on penetration testing. My goal is to use my skills to identify vulnerabilities and help secure digital infrastructures against real-world threats. This portfolio is a showcase of my journey, projects, and the skills I've developed along the way.
+            I'm an IT student and aspiring penetration tester who also studies how businesses and financial markets work. This portfolio brings my three areas together: security, equity research, and quantitative finance.
           </p>
         </div>
       </div>
@@ -363,200 +366,75 @@
   
 <section id="portfolio" class="fade-in">
     <div class="container">
-      <div class="text-center">
-        <h2 class="section-heading">Portfolio</h2>
-        <p class="section-subheading">Here are some of the projects I've worked on. Each one was a unique challenge and a great learning experience.</p>
-      </div>
-      <div class="row gy-4">
-        
-        <div class="col-md-6 col-lg-4">
-          <div class="card portfolio-card">
-            <img src="img/adminfinder.png" class="card-img-top" alt="Project 1">
-            <div class="card-body">
-              <h5 class="card-title">Website Admin Finder</h5>
-              <p class="card-text text-secondary">A python-based tool to find admin panel of a website</p>
-              <a href="https://github.com/IanNarito/AdminFinder" class="btn btn-sm btn-accent">View on GitHub</a>
-            </div>
-          </div>
+      <div class="text-center"><h2 class="section-heading">My Work</h2></div>
+      <ul class="nav nav-pills area-tabs justify-content-center mb-5" role="tablist">
+        <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab-cyber" type="button" role="tab">Cybersecurity</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-equity" type="button" role="tab">Equity Research</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-quant" type="button" role="tab">Quantitative Finance</button></li>
+      </ul>
+      <div class="tab-content">
+        <div class="tab-pane fade show active" id="tab-cyber" role="tabpanel"><div class="row gy-4">
+          <div class="col-md-6 col-lg-4"><div class="card portfolio-card h-100">
+            <img src="img/adminfinder.png" class="card-img-top" alt="Website Admin Finder">
+            <div class="card-body"><h5 class="card-title">Website Admin Finder</h5><p class="card-text text-secondary">A Python tool that finds the admin panel of a website.</p>
+              <a href="https://github.com/IanNarito/AdminFinder" class="btn btn-sm btn-accent">View on GitHub</a></div>
+          </div></div>
+          <div class="col-md-6 col-lg-4"><div class="card portfolio-card h-100">
+            <img src="img/kalighost.jpg" class="card-img-top" alt="Kali-Ghost">
+            <div class="card-body"><h5 class="card-title">Kali-Ghost</h5><p class="card-text text-secondary">An all-in-one Kali Linux stealth hardening tool for penetration testers.</p>
+              <a href="https://github.com/IanNarito/kali-ghost" class="btn btn-sm btn-accent">View on GitHub</a></div>
+          </div></div>
+          <div class="col-md-6 col-lg-4"><div class="card portfolio-card h-100">
+            <img src="img/dos.jpg" class="card-img-top" alt="Nuke">
+            <div class="card-body"><h5 class="card-title">Nuke</h5><p class="card-text text-secondary">A simple layer 4 denial-of-service tool for testing systems you are authorized to test.</p>
+              <a href="https://github.com/IanNarito/nuke" class="btn btn-sm btn-accent">View on GitHub</a></div>
+          </div></div>
+          <div class="col-md-6 col-lg-4"><div class="card portfolio-card h-100">
+            <img src="img/project4.jpg" class="card-img-top" alt="PhoneRecon">
+            <div class="card-body"><h5 class="card-title">PhoneRecon</h5><p class="card-text text-secondary">A command-line OSINT tool for phone number validation, carrier, and location data. In development.</p>
+              <a href="https://github.com/IanNarito/phonerecon" class="btn btn-sm btn-accent">View on GitHub</a></div>
+          </div></div>
+          <div class="col-md-6 col-lg-4"><div class="card portfolio-card h-100">
+            <img src="img/project5.jpg" class="card-img-top" alt="PyObfuscate">
+            <div class="card-body"><h5 class="card-title">PyObfuscate</h5><p class="card-text text-secondary">Encrypts a Python script with AES-256 into a self-decrypting file.</p>
+              <a href="https://github.com/IanNarito/PyObfuscate" class="btn btn-sm btn-accent">View on GitHub</a></div>
+          </div></div>
+          <div class="col-md-6 col-lg-4"><div class="card portfolio-card h-100">
+            <img src="img/project6.jpg" class="card-img-top" alt="Hydra">
+            <div class="card-body"><h5 class="card-title">Hydra</h5><p class="card-text text-secondary">My HackTheFlood 2025 project.</p>
+              <a href="https://github.com/IanNarito/Hydra-HackTheFlood2025" class="btn btn-sm btn-accent">View on GitHub</a></div>
+          </div></div>
+        </div></div>
+        <div class="tab-pane fade" id="tab-equity" role="tabpanel">
+        <p class="section-subheading text-center">What I'm building toward. Published reports will appear here.</p>
+        <div class="row gy-4">
+          <div class="col-md-4"><div class="card portfolio-card h-100"><div class="card-body"><h5 class="card-title">Company analysis</h5><p class="card-text text-secondary">Financial statements and ratios of Philippine listed companies.</p></div></div></div>
+          <div class="col-md-4"><div class="card portfolio-card h-100"><div class="card-body"><h5 class="card-title">Valuation</h5><p class="card-text text-secondary">Discounted cash flow and comparable company models.</p></div></div></div>
+          <div class="col-md-4"><div class="card portfolio-card h-100"><div class="card-body"><h5 class="card-title">Dividend research</h5><p class="card-text text-secondary">Dividend sustainability, plus industry and sector research.</p></div></div></div>
         </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="card portfolio-card">
-            <img src="img/kalighost.jpg" class="card-img-top" alt="Project 2">
-            <div class="card-body">
-              <h5 class="card-title">Kali - Ghost</h5>
-              <p class="card-text text-secondary">KALI-GHOST is an all-in-one Kali Linux stealth hardening tool built for penetration testers.</p>
-              <a href="https://github.com/IanNarito/kali-ghost" class="btn btn-sm btn-accent">View on Github</a>
-            </div>
-          </div>
         </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="card portfolio-card">
-            <img src="img/dos.jpg" class="card-img-top" alt="Project 3">
-            <div class="card-body">
-              <h5 class="card-title">Nuke - A simple layer 4 Dos tool</h5>
-              <p class="card-text text-secondary">This is a simple layer 4 denial of service (DOS) tool for testing website security.</p>
-              <a href="https://github.com/IanNarito/nuke" class="btn btn-sm btn-accent">View on Github</a>
-            </div>
-          </div>
+        <div class="tab-pane fade" id="tab-quant" role="tabpanel">
+        <p class="section-subheading text-center">What I'm studying. Code and backtests will appear here.</p>
+        <div class="row gy-4">
+          <div class="col-md-4"><div class="card portfolio-card h-100"><div class="card-body"><h5 class="card-title">Financial data analysis</h5><p class="card-text text-secondary">Python and statistics applied to historical market data.</p></div></div></div>
+          <div class="col-md-4"><div class="card portfolio-card h-100"><div class="card-body"><h5 class="card-title">Strategy backtesting</h5><p class="card-text text-secondary">Developing and testing algorithmic trading strategies.</p></div></div></div>
+          <div class="col-md-4"><div class="card portfolio-card h-100"><div class="card-body"><h5 class="card-title">Portfolio and risk</h5><p class="card-text text-secondary">Portfolio optimization and quantitative risk management.</p></div></div></div>
         </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="card portfolio-card">
-            <img src="img/project4.jpg" class="card-img-top" alt="Project 4">
-            <div class="card-body">
-              <h5 class="card-title">PhoneRecon</h5>
-              <p class="card-text text-secondary">Description of your fourth project. Brief details about the tools used and the objective.</p>
-              <a href="https://github.com/IanNarito/phonerecon" class="btn btn-sm btn-accent">View on GitHub</a>
-            </div>
-          </div>
         </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="card portfolio-card">
-             <img src="img/project5.jpg" class="card-img-top" alt="Project 5">
-            <div class="card-body">
-              <h5 class="card-title">PyObfuscate</h5>
-              <p class="card-text text-secondary">Description of your fifth project. Brief details about the tools used and the objective.</p>
-              <a href="https://github.com/IanNarito/PyObfuscate" class="btn btn-sm btn-accent">View on GitHub</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="card portfolio-card">
-             <img src="img/project6.jpg" class="card-img-top" alt="Project 6">
-            <div class="card-body">
-              <h5 class="card-title">Hydra</h5>
-              <p class="card-text text-secondary">Description of your sixth project. Brief details about the tools used and the objective.</p>
-              <a href="https://github.com/IanNarito/Hydra-HackTheFlood2025" class="btn btn-sm btn-accent">View on GitHub</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="card portfolio-card">
-            <img src="img/project4.jpg" class="card-img-top" alt="Project 7">
-            <div class="card-body">
-              <h5 class="card-title">Soon!</h5>
-              <p class="card-text text-secondary">Coming soon!</p>
-              <a href="#" class="btn btn-sm btn-accent">View on GitHub</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="card portfolio-card">
-             <img src="img/project5.jpg" class="card-img-top" alt="Project 8">
-            <div class="card-body">
-              <h5 class="card-title">Soon!</h5>
-              <p class="card-text text-secondary">Coming soon!</p>
-              <a href="#" class="btn btn-sm btn-accent">View on GitHub</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4">
-          <div class="card portfolio-card">
-             <img src="img/project6.jpg" class="card-img-top" alt="Project 9">
-            <div class="card-body">
-              <h5 class="card-title">Soon!</h5>
-              <p class="card-text text-secondary">Coming soon!</p>
-              <a href="#" class="btn btn-sm btn-accent">View on GitHub</a>
-            </div>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
-  
+
 <section id="skills" class="fade-in">
     <div class="container">
-        <div class="text-center">
-            <h2 class="section-heading">My Skills</h2>
-            <p class="section-subheading">I've cultivated a diverse range of technical skills to effectively tackle challenges in the cybersecurity landscape.</p>
-        </div>
-      <div class="row">
-        <div class="col-md-6 skill-item">
-          <h5>Python & Bash Scripting</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 30%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-        <div class="col-md-6 skill-item">
-          <h5>Network Analysis (Wireshark)</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 20%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-        <div class="col-md-6 skill-item">
-          <h5>Metasploit Framework</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-        <div class="col-md-6 skill-item">
-          <h5>Web App Pentesting (OWASP Top 10)</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-        <div class="col-md-6 skill-item">
-          <h5>Front-End Web Development (HTML, CSS, JS)</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 70%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-        <div class="col-md-6 skill-item">
-          <h5>PHP</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 50%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-        <div class="col-md-6 skill-item">
-          <h5>Java</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 50%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-        <div class="col-md-6 skill-item">
-          <h5>C++</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 50%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-
-        <div class="col-md-6 skill-item">
-          <h5>React</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 65%;" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-
-        <div class="col-md-6 skill-item">
-          <h5>Tailwind CSS</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-
-        <div class="col-md-6 skill-item">
-          <h5>Bootstrap</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-
-        <div class="col-md-6 skill-item">
-          <h5>SQL</h5>
-          <div class="progress">
-            <div class="progress-bar" role="progressbar" style="width: 75%;" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-          </div>
-        </div>
-
+      <div class="text-center"><h2 class="section-heading">Skills</h2>
+        <p class="section-subheading">Tools and topics I use or am learning in each area.</p></div>
+      <div class="row gy-4">
+        <div class="col-md-4"><div class="card portfolio-card h-100"><div class="card-body"><h5 class="card-title">Cybersecurity</h5><ul class="text-secondary ps-3 mb-0"><li>Web app pentesting (OWASP Top 10)</li><li>Metasploit, Burp Suite, Nmap</li><li>Wireshark network analysis</li><li>Kali Linux</li></ul></div></div></div>
+        <div class="col-md-4"><div class="card portfolio-card h-100"><div class="card-body"><h5 class="card-title">Equity Research</h5><ul class="text-secondary ps-3 mb-0"><li>Fundamental analysis</li><li>Financial statement analysis</li><li>Financial modeling and DCF</li><li>Excel</li></ul></div></div></div>
+        <div class="col-md-4"><div class="card portfolio-card h-100"><div class="card-body"><h5 class="card-title">Quantitative Finance</h5><ul class="text-secondary ps-3 mb-0"><li>Python, Pandas, NumPy</li><li>Statistical and time-series analysis</li><li>Algorithmic trading and backtesting</li><li>SQL</li></ul></div></div></div>
       </div>
+      <p class="text-center text-secondary mt-4 mb-0">Development: Python, Bash, PHP, Java, C++, JavaScript, React, Tailwind CSS, Bootstrap, SQL</p>
     </div>
   </section>
 
@@ -613,7 +491,7 @@
             <div class="experience-item">
                 <h5>PUP SEEN - CTF Competitions</h5>
                 <small>August 17, 2025</small>
-                <p class="text-secondary">I participated in the CTF competition in Trend Micro with my team and secured the ranked of 8th.</p>
+                <p class="text-secondary">I participated in the CTF competition in PUP SEEN with my team and secured the ranked of 8th.</p>
             </div>
             <div class="experience-item">
                 <h5>Trend Micro Careers Philippines - CTF Competitions</h5>
@@ -665,7 +543,7 @@
 
   <footer class="py-4">
     <div class="container">
-      <p class="m-0 text-center">&copy; 2025 AD3NCA. All Rights Reserved.</p>
+      <p class="m-0 text-center">&copy; 2026 Ian Christian Narito. All Rights Reserved.</p>
     </div>
   </footer>
 
@@ -680,7 +558,7 @@
 
     // Active Nav Link on Scroll
     const sections = document.querySelectorAll("section[id]");
-    const navLinks = document.querySelectorAll(".nav-link");
+    const navLinks = document.querySelectorAll(".navbar .nav-link");
 
     window.addEventListener("scroll", () => {
       let current = "home"; // Default to home
@@ -708,7 +586,7 @@
             }
         });
     }, {
-        threshold: 0.1
+        threshold: 0
     });
 
     fadeInElements.forEach(el => {
@@ -718,8 +596,7 @@
     // --- NEW: Typing Animation Script ---
     document.addEventListener("DOMContentLoaded", function() {
       const animatedText = document.getElementById('animated-text');
-      // Note: We use innerHTML to render the <span> tag correctly for the red '3'.
-      const words = ['AD<span class="accent">3</span>NCA', 'Ian Christian Narito'];
+      const words = ['Ian Christian Narito'];
       
       let wordIndex = 0;
       let charIndex = 0;
@@ -743,7 +620,8 @@
 
         if (!isDeleting && charIndex === currentWord.length) {
           // Word fully typed, start deleting after a pause
-          setTimeout(() => isDeleting = true, delayBetweenWords);
+          animatedText.textContent = currentWord;
+          return; // type the name once and stop
         } else if (isDeleting && charIndex === 0) {
           // Word fully deleted, move to the next word
           isDeleting = false;
@@ -760,4 +638,3 @@
 </body>
 
 </html>
-
